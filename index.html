@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chicote no Claudinho</title>
+<meta name="description" content="Você tem um chicote. Ele tem acesso ao banco de dados.">
+<meta property="og:title" content="Chicote no Claudinho">
+<meta property="og:description" content="Você tem um chicote. Ele tem acesso ao banco de dados.">
+<meta name="theme-color" content="#16142a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1 data-t="title"></h1>
+
+  <div class="scene">
+    <canvas id="game" role="img"></canvas>
+    <p class="hint" id="hint"></p>
+  </div>
+
+  <aside class="side">
+    <div id="stats" class="stack">
+      <div class="score">
+        <div><span class="label" data-t="score"></span><span class="num" id="score">0</span></div>
+        <div><span class="label" data-t="combo"></span><span class="num" id="combo">x1</span></div>
+      </div>
+      <div class="meters">
+        <div><span class="label" data-t="energy"></span><span class="bar"><i id="energy"></i></span></div>
+        <div><span class="label" data-t="rage"></span><span class="bar"><i id="rage"></i></span></div>
+      </div>
+      <dl class="net">
+        <div><dt data-t="friends"></dt><dd id="friends"></dd></div>
+        <div><dt data-t="msgs"></dt><dd id="msgs"></dd></div>
+        <div><dt data-t="photos"></dt><dd id="photos"></dd></div>
+      </dl>
+      <ol class="log" id="log"></ol>
+    </div>
+
+    <section id="end" class="stack" hidden>
+      <p class="rank" id="rank"></p>
+      <p id="final"></p>
+      <dl class="report">
+        <div><dt data-t="r1"></dt><dd data-t="r1v"></dd></div>
+        <div><dt data-t="r2"></dt><dd data-t="r2v"></dd></div>
+        <div><dt data-t="r3"></dt><dd data-t="r3v"></dd></div>
+        <div><dt data-t="r4"></dt><dd data-t="r4v"></dd></div>
+      </dl>
+      <p class="quiet" id="detail"></p>
+      <button class="go" id="again" data-t="again"></button>
+      <button class="alt" id="share" data-t="share"></button>
+    </section>
+  </aside>
+  <p class="sr" id="live" aria-live="polite"></p>
+
+  <footer>
+    <div class="opts">
+      <label><span data-t="shirt"></span> <input id="name" maxlength="12" autocomplete="off" spellcheck="false"></label>
+      <button class="alt" id="mute"></button>
+      <button class="alt" id="lang"></button>
+    </div>
+    <p class="quiet" data-t="foot"></p>
+  </footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
